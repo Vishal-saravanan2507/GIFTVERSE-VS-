@@ -1,0 +1,7 @@
+import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, PieChart, Pie, Cell, LineChart, Line } from "recharts";
+export default function Charts({type,data}: {type:"pie"|"budget"|"line",data:any[]}){
+ const colors=["#2f4a36","#829579","#c79a50","#a66d4a","#d8c596"];
+ if(type==="pie")return <div className="table-card regional" role="img" aria-label="Regional campaign split chart"><h3>Regional order split</h3><div style={{height:240}}><ResponsiveContainer><PieChart><Pie data={data} dataKey="value" nameKey="name" innerRadius={55} outerRadius={90} label>{data.map((_,i)=><Cell key={i} fill={colors[i%colors.length]}/>)}</Pie><Tooltip/></PieChart></ResponsiveContainer></div></div>;
+ if(type==="line")return <div style={{height:260}} role="img" aria-label="Carbon trend chart"><ResponsiveContainer><LineChart data={data}><CartesianGrid strokeDasharray="3 3" stroke="#e7e1d2"/><XAxis dataKey="m"/><YAxis/><Tooltip/><Line type="monotone" dataKey="cost" stroke="#829579" strokeWidth={3}/></LineChart></ResponsiveContainer></div>;
+ return <div style={{height:260}} role="img" aria-label="Campaign budget chart"><ResponsiveContainer><BarChart data={data}><CartesianGrid strokeDasharray="3 3" stroke="#e7e1d2"/><XAxis dataKey="m"/><YAxis/><Tooltip/><Bar dataKey="budget" fill="#2f4a36" radius={[6,6,0,0]}/><Bar dataKey="cost" fill="#c79a50" radius={[6,6,0,0]}/></BarChart></ResponsiveContainer></div>;
+}

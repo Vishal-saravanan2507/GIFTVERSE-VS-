@@ -1,0 +1,7002 @@
+[
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Finance",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Operations",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Manager",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Engineer",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Operations",
+    "region": "Chennai",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Operations",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Chennai",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Finance",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Eco-conscious",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C017",
+    "role": "Finance",
+    "region": "Mumbai",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C018",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C019",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C020",
+    "role": "Operations",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C021",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C022",
+    "role": "Operations",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C023",
+    "role": "Manager",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C024",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C001",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Traditional",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C002",
+    "role": "Sales",
+    "region": "Mumbai",
+    "lifestyle": "Minimal",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C003",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C004",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C005",
+    "role": "Sales",
+    "region": "Chennai",
+    "lifestyle": "Eco-conscious",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C006",
+    "role": "Finance",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C007",
+    "role": "Sales",
+    "region": "Delhi",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C008",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C009",
+    "role": "Manager",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "vegan"
+  },
+  {
+    "cohort_id": "C010",
+    "role": "Engineer",
+    "region": "Delhi",
+    "lifestyle": "Traditional",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C011",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Eco-conscious",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C012",
+    "role": "Finance",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C013",
+    "role": "Sales",
+    "region": "Bangalore",
+    "lifestyle": "Active",
+    "diet": "veg"
+  },
+  {
+    "cohort_id": "C014",
+    "role": "Manager",
+    "region": "Delhi",
+    "lifestyle": "Active",
+    "diet": "diabetic-friendly"
+  },
+  {
+    "cohort_id": "C015",
+    "role": "Engineer",
+    "region": "Mumbai",
+    "lifestyle": "Eco-conscious",
+    "diet": "gluten-free"
+  },
+  {
+    "cohort_id": "C016",
+    "role": "Engineer",
+    "region": "Coimbatore",
+    "lifestyle": "Minimal",
+    "diet": "veg"
+  }
+]

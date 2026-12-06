@@ -1,0 +1,20 @@
+:root {
+  --forest: #2f4a36;
+  --forest-dark: #213729;
+  --sage: #829579;
+  --leaf: #5f7d51;
+  --cream: #f7f3e8;
+  --sand: #eee6d3;
+  --clay: #a66d4a;
+  --gold: #c79a50;
+  --ink: #263229;
+  --muted: #6e766d;
+  --white: #fffdf7;
+  --line: #ded8c8;
+  --radius-sm: 10px;
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 12px 36px rgba(53, 69, 55, .10);
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Inter, "Segoe UI", sans-serif;
+}

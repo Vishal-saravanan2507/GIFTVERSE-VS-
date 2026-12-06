@@ -1,0 +1,2650 @@
+[
+  {
+    "id": "SKU0001",
+    "name": "Pearl Millet 1",
+    "category": "millets",
+    "price": 470,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 170,
+      "Bangalore": 205,
+      "Mumbai": 118,
+      "Delhi": 55,
+      "Coimbatore": 43
+    },
+    "vendor_id": "V011",
+    "lead_time_days": 3,
+    "carbon_kg": 0.71,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0001.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0002",
+    "name": "Organic Cashew 2",
+    "category": "organic",
+    "price": 770,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 71,
+      "Bangalore": 214,
+      "Mumbai": 162,
+      "Delhi": 252,
+      "Coimbatore": 206
+    },
+    "vendor_id": "V003",
+    "lead_time_days": 4,
+    "carbon_kg": 0.37,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0002.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0003",
+    "name": "Jaggery Nut Bar 3",
+    "category": "snacks",
+    "price": 270,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 107,
+      "Bangalore": 293,
+      "Mumbai": 145,
+      "Delhi": 103,
+      "Coimbatore": 256
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 4,
+    "carbon_kg": 0.89,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0003.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0004",
+    "name": "Coorg Coffee 4",
+    "category": "coffee",
+    "price": 530,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 186,
+      "Bangalore": 48,
+      "Mumbai": 137,
+      "Delhi": 36,
+      "Coimbatore": 181
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 4,
+    "carbon_kg": 0.13,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0004.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0005",
+    "name": "Sattva Spice Blend 5",
+    "category": "spices",
+    "price": 390,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 128,
+      "Bangalore": 275,
+      "Mumbai": 222,
+      "Delhi": 254,
+      "Coimbatore": 93
+    },
+    "vendor_id": "V005",
+    "lead_time_days": 3,
+    "carbon_kg": 0.28,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0005.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0006",
+    "name": "Bamboo Desk Set 6",
+    "category": "bamboo",
+    "price": 590,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 224,
+      "Bangalore": 205,
+      "Mumbai": 132,
+      "Delhi": 90,
+      "Coimbatore": 280
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 2,
+    "carbon_kg": 0.7,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0006.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0007",
+    "name": "Recycled Notebook 7",
+    "category": "stationery",
+    "price": 350,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 236,
+      "Bangalore": 52,
+      "Mumbai": 217,
+      "Delhi": 215,
+      "Coimbatore": 259
+    },
+    "vendor_id": "V009",
+    "lead_time_days": 4,
+    "carbon_kg": 0.88,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0007.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0008",
+    "name": "Terracotta Herb 8",
+    "category": "plants",
+    "price": 420,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 294,
+      "Bangalore": 156,
+      "Mumbai": 194,
+      "Delhi": 77,
+      "Coimbatore": 170
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 3,
+    "carbon_kg": 0.45,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0008.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0009",
+    "name": "Handloom Cotton Pouch 9",
+    "category": "handloom",
+    "price": 500,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 276,
+      "Bangalore": 111,
+      "Mumbai": 279,
+      "Delhi": 74,
+      "Coimbatore": 172
+    },
+    "vendor_id": "V011",
+    "lead_time_days": 6,
+    "carbon_kg": 0.58,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0009.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0010",
+    "name": "Pearl Millet 10",
+    "category": "millets",
+    "price": 350,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 296,
+      "Bangalore": 291,
+      "Mumbai": 20,
+      "Delhi": 185,
+      "Coimbatore": 270
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 2,
+    "carbon_kg": 0.84,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0010.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0011",
+    "name": "Organic Cashew 11",
+    "category": "organic",
+    "price": 740,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 142,
+      "Bangalore": 49,
+      "Mumbai": 143,
+      "Delhi": 60,
+      "Coimbatore": 63
+    },
+    "vendor_id": "V012",
+    "lead_time_days": 5,
+    "carbon_kg": 0.75,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0011.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0012",
+    "name": "Jaggery Nut Bar 12",
+    "category": "snacks",
+    "price": 300,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 85,
+      "Bangalore": 263,
+      "Mumbai": 104,
+      "Delhi": 155,
+      "Coimbatore": 290
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 5,
+    "carbon_kg": 0.87,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0012.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0013",
+    "name": "Coorg Coffee 13",
+    "category": "coffee",
+    "price": 590,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 179,
+      "Bangalore": 224,
+      "Mumbai": 211,
+      "Delhi": 244,
+      "Coimbatore": 284
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 2,
+    "carbon_kg": 0.28,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0013.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0014",
+    "name": "Sattva Spice Blend 14",
+    "category": "spices",
+    "price": 280,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 132,
+      "Bangalore": 23,
+      "Mumbai": 56,
+      "Delhi": 50,
+      "Coimbatore": 137
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 2,
+    "carbon_kg": 0.78,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0014.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0015",
+    "name": "Bamboo Desk Set 15",
+    "category": "bamboo",
+    "price": 480,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 268,
+      "Bangalore": 129,
+      "Mumbai": 296,
+      "Delhi": 87,
+      "Coimbatore": 262
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 8,
+    "carbon_kg": 0.47,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0015.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0016",
+    "name": "Recycled Notebook 16",
+    "category": "stationery",
+    "price": 290,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 240,
+      "Bangalore": 201,
+      "Mumbai": 236,
+      "Delhi": 230,
+      "Coimbatore": 259
+    },
+    "vendor_id": "V012",
+    "lead_time_days": 2,
+    "carbon_kg": 0.63,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0016.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0017",
+    "name": "Terracotta Herb 17",
+    "category": "plants",
+    "price": 440,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 226,
+      "Bangalore": 193,
+      "Mumbai": 75,
+      "Delhi": 147,
+      "Coimbatore": 118
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 6,
+    "carbon_kg": 0.45,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0017.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0018",
+    "name": "Handloom Cotton Pouch 18",
+    "category": "handloom",
+    "price": 420,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 147,
+      "Bangalore": 58,
+      "Mumbai": 246,
+      "Delhi": 70,
+      "Coimbatore": 45
+    },
+    "vendor_id": "V011",
+    "lead_time_days": 6,
+    "carbon_kg": 0.77,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0018.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0019",
+    "name": "Pearl Millet 19",
+    "category": "millets",
+    "price": 470,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 105,
+      "Bangalore": 228,
+      "Mumbai": 268,
+      "Delhi": 266,
+      "Coimbatore": 129
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 2,
+    "carbon_kg": 0.22,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0019.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0020",
+    "name": "Organic Cashew 20",
+    "category": "organic",
+    "price": 530,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 252,
+      "Bangalore": 166,
+      "Mumbai": 236,
+      "Delhi": 269,
+      "Coimbatore": 99
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 4,
+    "carbon_kg": 0.26,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0020.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0021",
+    "name": "Jaggery Nut Bar 21",
+    "category": "snacks",
+    "price": 210,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 180,
+      "Bangalore": 49,
+      "Mumbai": 45,
+      "Delhi": 264,
+      "Coimbatore": 277
+    },
+    "vendor_id": "V009",
+    "lead_time_days": 3,
+    "carbon_kg": 0.13,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0021.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0022",
+    "name": "Coorg Coffee 22",
+    "category": "coffee",
+    "price": 510,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 55,
+      "Bangalore": 54,
+      "Mumbai": 140,
+      "Delhi": 226,
+      "Coimbatore": 81
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 3,
+    "carbon_kg": 0.55,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0022.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0023",
+    "name": "Sattva Spice Blend 23",
+    "category": "spices",
+    "price": 280,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 287,
+      "Bangalore": 181,
+      "Mumbai": 153,
+      "Delhi": 124,
+      "Coimbatore": 180
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 4,
+    "carbon_kg": 0.4,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0023.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0024",
+    "name": "Bamboo Desk Set 24",
+    "category": "bamboo",
+    "price": 620,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 181,
+      "Bangalore": 57,
+      "Mumbai": 24,
+      "Delhi": 254,
+      "Coimbatore": 71
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 6,
+    "carbon_kg": 0.25,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0024.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0025",
+    "name": "Recycled Notebook 25",
+    "category": "stationery",
+    "price": 280,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 145,
+      "Bangalore": 209,
+      "Mumbai": 165,
+      "Delhi": 100,
+      "Coimbatore": 244
+    },
+    "vendor_id": "V009",
+    "lead_time_days": 7,
+    "carbon_kg": 0.33,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0025.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0026",
+    "name": "Terracotta Herb 26",
+    "category": "plants",
+    "price": 440,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 173,
+      "Bangalore": 73,
+      "Mumbai": 88,
+      "Delhi": 155,
+      "Coimbatore": 79
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 7,
+    "carbon_kg": 0.53,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0026.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0027",
+    "name": "Handloom Cotton Pouch 27",
+    "category": "handloom",
+    "price": 390,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 195,
+      "Bangalore": 124,
+      "Mumbai": 155,
+      "Delhi": 278,
+      "Coimbatore": 270
+    },
+    "vendor_id": "V005",
+    "lead_time_days": 8,
+    "carbon_kg": 0.12,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0027.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0028",
+    "name": "Pearl Millet 28",
+    "category": "millets",
+    "price": 420,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 42,
+      "Bangalore": 21,
+      "Mumbai": 190,
+      "Delhi": 86,
+      "Coimbatore": 154
+    },
+    "vendor_id": "V003",
+    "lead_time_days": 7,
+    "carbon_kg": 0.44,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0028.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0029",
+    "name": "Organic Cashew 29",
+    "category": "organic",
+    "price": 700,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 77,
+      "Bangalore": 58,
+      "Mumbai": 96,
+      "Delhi": 299,
+      "Coimbatore": 38
+    },
+    "vendor_id": "V006",
+    "lead_time_days": 6,
+    "carbon_kg": 0.53,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0029.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0030",
+    "name": "Jaggery Nut Bar 30",
+    "category": "snacks",
+    "price": 250,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 206,
+      "Bangalore": 40,
+      "Mumbai": 203,
+      "Delhi": 127,
+      "Coimbatore": 147
+    },
+    "vendor_id": "V011",
+    "lead_time_days": 2,
+    "carbon_kg": 0.37,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0030.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0031",
+    "name": "Coorg Coffee 31",
+    "category": "coffee",
+    "price": 520,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 99,
+      "Bangalore": 141,
+      "Mumbai": 103,
+      "Delhi": 110,
+      "Coimbatore": 231
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 3,
+    "carbon_kg": 0.68,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0031.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0032",
+    "name": "Sattva Spice Blend 32",
+    "category": "spices",
+    "price": 310,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 156,
+      "Bangalore": 101,
+      "Mumbai": 75,
+      "Delhi": 215,
+      "Coimbatore": 39
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 3,
+    "carbon_kg": 0.24,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0032.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0033",
+    "name": "Bamboo Desk Set 33",
+    "category": "bamboo",
+    "price": 670,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 136,
+      "Bangalore": 134,
+      "Mumbai": 32,
+      "Delhi": 118,
+      "Coimbatore": 224
+    },
+    "vendor_id": "V006",
+    "lead_time_days": 4,
+    "carbon_kg": 0.79,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0033.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0034",
+    "name": "Recycled Notebook 34",
+    "category": "stationery",
+    "price": 360,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 280,
+      "Bangalore": 224,
+      "Mumbai": 294,
+      "Delhi": 189,
+      "Coimbatore": 34
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 4,
+    "carbon_kg": 0.23,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0034.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0035",
+    "name": "Terracotta Herb 35",
+    "category": "plants",
+    "price": 430,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 75,
+      "Bangalore": 242,
+      "Mumbai": 196,
+      "Delhi": 180,
+      "Coimbatore": 243
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 6,
+    "carbon_kg": 0.17,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0035.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0036",
+    "name": "Handloom Cotton Pouch 36",
+    "category": "handloom",
+    "price": 500,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 42,
+      "Bangalore": 243,
+      "Mumbai": 20,
+      "Delhi": 286,
+      "Coimbatore": 295
+    },
+    "vendor_id": "V011",
+    "lead_time_days": 7,
+    "carbon_kg": 0.85,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0036.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0037",
+    "name": "Pearl Millet 37",
+    "category": "millets",
+    "price": 440,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 240,
+      "Bangalore": 55,
+      "Mumbai": 189,
+      "Delhi": 180,
+      "Coimbatore": 83
+    },
+    "vendor_id": "V012",
+    "lead_time_days": 4,
+    "carbon_kg": 0.5,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0037.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0038",
+    "name": "Organic Cashew 38",
+    "category": "organic",
+    "price": 690,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 171,
+      "Bangalore": 85,
+      "Mumbai": 118,
+      "Delhi": 235,
+      "Coimbatore": 214
+    },
+    "vendor_id": "V011",
+    "lead_time_days": 7,
+    "carbon_kg": 0.82,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0038.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0039",
+    "name": "Jaggery Nut Bar 39",
+    "category": "snacks",
+    "price": 260,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 300,
+      "Bangalore": 20,
+      "Mumbai": 175,
+      "Delhi": 166,
+      "Coimbatore": 127
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 8,
+    "carbon_kg": 0.56,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0039.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0040",
+    "name": "Coorg Coffee 40",
+    "category": "coffee",
+    "price": 530,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 246,
+      "Bangalore": 129,
+      "Mumbai": 281,
+      "Delhi": 262,
+      "Coimbatore": 106
+    },
+    "vendor_id": "V011",
+    "lead_time_days": 2,
+    "carbon_kg": 0.31,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0040.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0041",
+    "name": "Sattva Spice Blend 41",
+    "category": "spices",
+    "price": 360,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 67,
+      "Bangalore": 140,
+      "Mumbai": 178,
+      "Delhi": 135,
+      "Coimbatore": 121
+    },
+    "vendor_id": "V003",
+    "lead_time_days": 2,
+    "carbon_kg": 0.12,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0041.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0042",
+    "name": "Bamboo Desk Set 42",
+    "category": "bamboo",
+    "price": 680,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 253,
+      "Bangalore": 232,
+      "Mumbai": 119,
+      "Delhi": 216,
+      "Coimbatore": 273
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 3,
+    "carbon_kg": 0.2,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0042.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0043",
+    "name": "Recycled Notebook 43",
+    "category": "stationery",
+    "price": 330,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 237,
+      "Bangalore": 132,
+      "Mumbai": 110,
+      "Delhi": 285,
+      "Coimbatore": 257
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 6,
+    "carbon_kg": 0.28,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0043.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0044",
+    "name": "Terracotta Herb 44",
+    "category": "plants",
+    "price": 420,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 257,
+      "Bangalore": 291,
+      "Mumbai": 182,
+      "Delhi": 246,
+      "Coimbatore": 278
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 8,
+    "carbon_kg": 0.82,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0044.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0045",
+    "name": "Handloom Cotton Pouch 45",
+    "category": "handloom",
+    "price": 420,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 250,
+      "Bangalore": 152,
+      "Mumbai": 146,
+      "Delhi": 161,
+      "Coimbatore": 286
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 7,
+    "carbon_kg": 0.28,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0045.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0046",
+    "name": "Pearl Millet 46",
+    "category": "millets",
+    "price": 390,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 140,
+      "Bangalore": 159,
+      "Mumbai": 191,
+      "Delhi": 183,
+      "Coimbatore": 296
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 3,
+    "carbon_kg": 0.2,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0046.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0047",
+    "name": "Organic Cashew 47",
+    "category": "organic",
+    "price": 620,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 52,
+      "Bangalore": 232,
+      "Mumbai": 228,
+      "Delhi": 189,
+      "Coimbatore": 297
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 5,
+    "carbon_kg": 0.13,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0047.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0048",
+    "name": "Jaggery Nut Bar 48",
+    "category": "snacks",
+    "price": 280,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 214,
+      "Bangalore": 264,
+      "Mumbai": 23,
+      "Delhi": 200,
+      "Coimbatore": 172
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 8,
+    "carbon_kg": 0.81,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0048.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0049",
+    "name": "Coorg Coffee 49",
+    "category": "coffee",
+    "price": 570,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 269,
+      "Bangalore": 132,
+      "Mumbai": 159,
+      "Delhi": 243,
+      "Coimbatore": 268
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 5,
+    "carbon_kg": 0.36,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0049.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0050",
+    "name": "Sattva Spice Blend 50",
+    "category": "spices",
+    "price": 360,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 259,
+      "Bangalore": 85,
+      "Mumbai": 293,
+      "Delhi": 33,
+      "Coimbatore": 221
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 6,
+    "carbon_kg": 0.62,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0050.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0051",
+    "name": "Bamboo Desk Set 51",
+    "category": "bamboo",
+    "price": 490,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 256,
+      "Bangalore": 113,
+      "Mumbai": 45,
+      "Delhi": 153,
+      "Coimbatore": 214
+    },
+    "vendor_id": "V006",
+    "lead_time_days": 3,
+    "carbon_kg": 0.45,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0051.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0052",
+    "name": "Recycled Notebook 52",
+    "category": "stationery",
+    "price": 290,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 235,
+      "Bangalore": 149,
+      "Mumbai": 61,
+      "Delhi": 260,
+      "Coimbatore": 29
+    },
+    "vendor_id": "V012",
+    "lead_time_days": 6,
+    "carbon_kg": 0.12,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0052.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0053",
+    "name": "Terracotta Herb 53",
+    "category": "plants",
+    "price": 430,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 40,
+      "Bangalore": 35,
+      "Mumbai": 146,
+      "Delhi": 122,
+      "Coimbatore": 30
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 3,
+    "carbon_kg": 0.28,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0053.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0054",
+    "name": "Handloom Cotton Pouch 54",
+    "category": "handloom",
+    "price": 430,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 258,
+      "Bangalore": 151,
+      "Mumbai": 208,
+      "Delhi": 105,
+      "Coimbatore": 78
+    },
+    "vendor_id": "V003",
+    "lead_time_days": 4,
+    "carbon_kg": 0.17,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0054.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0055",
+    "name": "Pearl Millet 55",
+    "category": "millets",
+    "price": 330,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 223,
+      "Bangalore": 121,
+      "Mumbai": 58,
+      "Delhi": 144,
+      "Coimbatore": 72
+    },
+    "vendor_id": "V012",
+    "lead_time_days": 8,
+    "carbon_kg": 0.33,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0055.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0056",
+    "name": "Organic Cashew 56",
+    "category": "organic",
+    "price": 700,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 41,
+      "Bangalore": 197,
+      "Mumbai": 292,
+      "Delhi": 239,
+      "Coimbatore": 209
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 6,
+    "carbon_kg": 0.61,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0056.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0057",
+    "name": "Jaggery Nut Bar 57",
+    "category": "snacks",
+    "price": 210,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 74,
+      "Bangalore": 241,
+      "Mumbai": 205,
+      "Delhi": 255,
+      "Coimbatore": 98
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 3,
+    "carbon_kg": 0.68,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0057.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0058",
+    "name": "Coorg Coffee 58",
+    "category": "coffee",
+    "price": 590,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 258,
+      "Bangalore": 243,
+      "Mumbai": 157,
+      "Delhi": 185,
+      "Coimbatore": 145
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 4,
+    "carbon_kg": 0.8,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0058.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0059",
+    "name": "Sattva Spice Blend 59",
+    "category": "spices",
+    "price": 300,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 192,
+      "Bangalore": 34,
+      "Mumbai": 273,
+      "Delhi": 186,
+      "Coimbatore": 113
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 3,
+    "carbon_kg": 0.37,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0059.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0060",
+    "name": "Bamboo Desk Set 60",
+    "category": "bamboo",
+    "price": 520,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 25,
+      "Bangalore": 284,
+      "Mumbai": 117,
+      "Delhi": 63,
+      "Coimbatore": 143
+    },
+    "vendor_id": "V012",
+    "lead_time_days": 5,
+    "carbon_kg": 0.48,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0060.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0061",
+    "name": "Recycled Notebook 61",
+    "category": "stationery",
+    "price": 330,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 271,
+      "Bangalore": 249,
+      "Mumbai": 28,
+      "Delhi": 67,
+      "Coimbatore": 170
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 5,
+    "carbon_kg": 0.65,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0061.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0062",
+    "name": "Terracotta Herb 62",
+    "category": "plants",
+    "price": 340,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 262,
+      "Bangalore": 291,
+      "Mumbai": 196,
+      "Delhi": 237,
+      "Coimbatore": 189
+    },
+    "vendor_id": "V006",
+    "lead_time_days": 7,
+    "carbon_kg": 0.45,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0062.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0063",
+    "name": "Handloom Cotton Pouch 63",
+    "category": "handloom",
+    "price": 400,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 118,
+      "Bangalore": 181,
+      "Mumbai": 81,
+      "Delhi": 294,
+      "Coimbatore": 114
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 3,
+    "carbon_kg": 0.69,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0063.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0064",
+    "name": "Pearl Millet 64",
+    "category": "millets",
+    "price": 370,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 71,
+      "Bangalore": 119,
+      "Mumbai": 171,
+      "Delhi": 136,
+      "Coimbatore": 204
+    },
+    "vendor_id": "V003",
+    "lead_time_days": 4,
+    "carbon_kg": 0.09,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0064.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0065",
+    "name": "Organic Cashew 65",
+    "category": "organic",
+    "price": 660,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 47,
+      "Bangalore": 169,
+      "Mumbai": 84,
+      "Delhi": 271,
+      "Coimbatore": 72
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 6,
+    "carbon_kg": 0.31,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0065.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0066",
+    "name": "Jaggery Nut Bar 66",
+    "category": "snacks",
+    "price": 250,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 46,
+      "Bangalore": 149,
+      "Mumbai": 264,
+      "Delhi": 78,
+      "Coimbatore": 53
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 5,
+    "carbon_kg": 0.14,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0066.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0067",
+    "name": "Coorg Coffee 67",
+    "category": "coffee",
+    "price": 530,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 96,
+      "Bangalore": 175,
+      "Mumbai": 63,
+      "Delhi": 147,
+      "Coimbatore": 80
+    },
+    "vendor_id": "V009",
+    "lead_time_days": 8,
+    "carbon_kg": 0.42,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0067.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0068",
+    "name": "Sattva Spice Blend 68",
+    "category": "spices",
+    "price": 350,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 287,
+      "Bangalore": 214,
+      "Mumbai": 250,
+      "Delhi": 246,
+      "Coimbatore": 172
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 5,
+    "carbon_kg": 0.33,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0068.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0069",
+    "name": "Bamboo Desk Set 69",
+    "category": "bamboo",
+    "price": 600,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 126,
+      "Bangalore": 128,
+      "Mumbai": 155,
+      "Delhi": 61,
+      "Coimbatore": 100
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 3,
+    "carbon_kg": 0.53,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0069.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0070",
+    "name": "Recycled Notebook 70",
+    "category": "stationery",
+    "price": 260,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 260,
+      "Bangalore": 169,
+      "Mumbai": 36,
+      "Delhi": 138,
+      "Coimbatore": 167
+    },
+    "vendor_id": "V012",
+    "lead_time_days": 4,
+    "carbon_kg": 0.66,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0070.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0071",
+    "name": "Terracotta Herb 71",
+    "category": "plants",
+    "price": 360,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 155,
+      "Bangalore": 121,
+      "Mumbai": 237,
+      "Delhi": 78,
+      "Coimbatore": 298
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 7,
+    "carbon_kg": 0.2,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0071.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0072",
+    "name": "Handloom Cotton Pouch 72",
+    "category": "handloom",
+    "price": 390,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 50,
+      "Bangalore": 104,
+      "Mumbai": 177,
+      "Delhi": 167,
+      "Coimbatore": 244
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 5,
+    "carbon_kg": 0.64,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0072.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0073",
+    "name": "Pearl Millet 73",
+    "category": "millets",
+    "price": 430,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 244,
+      "Bangalore": 61,
+      "Mumbai": 40,
+      "Delhi": 241,
+      "Coimbatore": 185
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 4,
+    "carbon_kg": 0.1,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0073.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0074",
+    "name": "Organic Cashew 74",
+    "category": "organic",
+    "price": 580,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 157,
+      "Bangalore": 40,
+      "Mumbai": 109,
+      "Delhi": 260,
+      "Coimbatore": 285
+    },
+    "vendor_id": "V011",
+    "lead_time_days": 5,
+    "carbon_kg": 0.83,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0074.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0075",
+    "name": "Jaggery Nut Bar 75",
+    "category": "snacks",
+    "price": 220,
+    "weight_g": 250,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 271,
+      "Bangalore": 66,
+      "Mumbai": 260,
+      "Delhi": 198,
+      "Coimbatore": 229
+    },
+    "vendor_id": "V006",
+    "lead_time_days": 4,
+    "carbon_kg": 0.63,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0075.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0076",
+    "name": "Coorg Coffee 76",
+    "category": "coffee",
+    "price": 570,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 273,
+      "Bangalore": 167,
+      "Mumbai": 225,
+      "Delhi": 38,
+      "Coimbatore": 252
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 4,
+    "carbon_kg": 0.29,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0076.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0077",
+    "name": "Sattva Spice Blend 77",
+    "category": "spices",
+    "price": 290,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 283,
+      "Bangalore": 20,
+      "Mumbai": 297,
+      "Delhi": 256,
+      "Coimbatore": 231
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 3,
+    "carbon_kg": 0.51,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0077.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0078",
+    "name": "Bamboo Desk Set 78",
+    "category": "bamboo",
+    "price": 600,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 46,
+      "Bangalore": 124,
+      "Mumbai": 156,
+      "Delhi": 87,
+      "Coimbatore": 167
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 7,
+    "carbon_kg": 0.48,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0078.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0079",
+    "name": "Recycled Notebook 79",
+    "category": "stationery",
+    "price": 250,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 101,
+      "Bangalore": 179,
+      "Mumbai": 27,
+      "Delhi": 228,
+      "Coimbatore": 67
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 8,
+    "carbon_kg": 0.83,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0079.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0080",
+    "name": "Terracotta Herb 80",
+    "category": "plants",
+    "price": 360,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 275,
+      "Bangalore": 169,
+      "Mumbai": 280,
+      "Delhi": 159,
+      "Coimbatore": 232
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 5,
+    "carbon_kg": 0.28,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0080.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0081",
+    "name": "Handloom Cotton Pouch 81",
+    "category": "handloom",
+    "price": 440,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 280,
+      "Bangalore": 89,
+      "Mumbai": 55,
+      "Delhi": 161,
+      "Coimbatore": 232
+    },
+    "vendor_id": "V006",
+    "lead_time_days": 8,
+    "carbon_kg": 0.5,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0081.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0082",
+    "name": "Pearl Millet 82",
+    "category": "millets",
+    "price": 450,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 270,
+      "Bangalore": 96,
+      "Mumbai": 248,
+      "Delhi": 295,
+      "Coimbatore": 267
+    },
+    "vendor_id": "V006",
+    "lead_time_days": 4,
+    "carbon_kg": 0.53,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0082.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0083",
+    "name": "Organic Cashew 83",
+    "category": "organic",
+    "price": 660,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 116,
+      "Bangalore": 142,
+      "Mumbai": 216,
+      "Delhi": 139,
+      "Coimbatore": 230
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 4,
+    "carbon_kg": 0.69,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0083.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0084",
+    "name": "Jaggery Nut Bar 84",
+    "category": "snacks",
+    "price": 270,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 217,
+      "Bangalore": 97,
+      "Mumbai": 273,
+      "Delhi": 38,
+      "Coimbatore": 84
+    },
+    "vendor_id": "V009",
+    "lead_time_days": 6,
+    "carbon_kg": 0.35,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0084.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0085",
+    "name": "Coorg Coffee 85",
+    "category": "coffee",
+    "price": 430,
+    "weight_g": 500,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 71,
+      "Bangalore": 289,
+      "Mumbai": 253,
+      "Delhi": 27,
+      "Coimbatore": 93
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 8,
+    "carbon_kg": 0.62,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0085.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0086",
+    "name": "Sattva Spice Blend 86",
+    "category": "spices",
+    "price": 290,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 193,
+      "Bangalore": 223,
+      "Mumbai": 61,
+      "Delhi": 188,
+      "Coimbatore": 293
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 4,
+    "carbon_kg": 0.59,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0086.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0087",
+    "name": "Bamboo Desk Set 87",
+    "category": "bamboo",
+    "price": 660,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg"
+    ],
+    "region_stock": {
+      "Chennai": 55,
+      "Bangalore": 140,
+      "Mumbai": 167,
+      "Delhi": 136,
+      "Coimbatore": 66
+    },
+    "vendor_id": "V007",
+    "lead_time_days": 2,
+    "carbon_kg": 0.7,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0087.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0088",
+    "name": "Recycled Notebook 88",
+    "category": "stationery",
+    "price": 330,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 105,
+      "Bangalore": 173,
+      "Mumbai": 34,
+      "Delhi": 43,
+      "Coimbatore": 186
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 4,
+    "carbon_kg": 0.37,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Recycled+Notebook",
+    "image_url": "/static/images/products/SKU0088.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0089",
+    "name": "Terracotta Herb 89",
+    "category": "plants",
+    "price": 360,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 112,
+      "Bangalore": 107,
+      "Mumbai": 109,
+      "Delhi": 60,
+      "Coimbatore": 215
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 7,
+    "carbon_kg": 0.28,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Terracotta+Herb",
+    "image_url": "/static/images/products/SKU0089.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0090",
+    "name": "Handloom Cotton Pouch 90",
+    "category": "handloom",
+    "price": 500,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 256,
+      "Bangalore": 150,
+      "Mumbai": 255,
+      "Delhi": 150,
+      "Coimbatore": 24
+    },
+    "vendor_id": "V008",
+    "lead_time_days": 4,
+    "carbon_kg": 0.64,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Handloom+Cotton+Pouch",
+    "image_url": "/static/images/products/SKU0090.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0091",
+    "name": "Pearl Millet 91",
+    "category": "millets",
+    "price": 350,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 173,
+      "Bangalore": 237,
+      "Mumbai": 148,
+      "Delhi": 253,
+      "Coimbatore": 174
+    },
+    "vendor_id": "V004",
+    "lead_time_days": 5,
+    "carbon_kg": 0.78,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Pearl+Millet",
+    "image_url": "/static/images/products/SKU0091.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0092",
+    "name": "Organic Cashew 92",
+    "category": "organic",
+    "price": 550,
+    "weight_g": 200,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 171,
+      "Bangalore": 171,
+      "Mumbai": 31,
+      "Delhi": 222,
+      "Coimbatore": 160
+    },
+    "vendor_id": "V001",
+    "lead_time_days": 6,
+    "carbon_kg": 0.79,
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Organic+Cashew",
+    "image_url": "/static/images/products/SKU0092.svg",
+    "green_claim": true
+  },
+  {
+    "id": "SKU0093",
+    "name": "Jaggery Nut Bar 93",
+    "category": "snacks",
+    "price": 280,
+    "weight_g": 80,
+    "diet_tags": [
+      "veg",
+      "diabetic-friendly"
+    ],
+    "region_stock": {
+      "Chennai": 166,
+      "Bangalore": 137,
+      "Mumbai": 200,
+      "Delhi": 132,
+      "Coimbatore": 117
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 4,
+    "carbon_kg": 0.64,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Jaggery+Nut+Bar",
+    "image_url": "/static/images/products/SKU0093.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0094",
+    "name": "Coorg Coffee 94",
+    "category": "coffee",
+    "price": 550,
+    "weight_g": 350,
+    "diet_tags": [
+      "veg",
+      "vegan"
+    ],
+    "region_stock": {
+      "Chennai": 69,
+      "Bangalore": 40,
+      "Mumbai": 178,
+      "Delhi": 245,
+      "Coimbatore": 37
+    },
+    "vendor_id": "V010",
+    "lead_time_days": 4,
+    "carbon_kg": 0.68,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Coorg+Coffee",
+    "image_url": "/static/images/products/SKU0094.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0095",
+    "name": "Sattva Spice Blend 95",
+    "category": "spices",
+    "price": 280,
+    "weight_g": 150,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 232,
+      "Bangalore": 109,
+      "Mumbai": 122,
+      "Delhi": 87,
+      "Coimbatore": 296
+    },
+    "vendor_id": "V006",
+    "lead_time_days": 6,
+    "carbon_kg": 0.49,
+    "certifications": [
+      "FSSAI"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Sattva+Spice+Blend",
+    "image_url": "/static/images/products/SKU0095.svg",
+    "green_claim": false
+  },
+  {
+    "id": "SKU0096",
+    "name": "Bamboo Desk Set 96",
+    "category": "bamboo",
+    "price": 530,
+    "weight_g": 120,
+    "diet_tags": [
+      "veg",
+      "vegan",
+      "gluten-free"
+    ],
+    "region_stock": {
+      "Chennai": 266,
+      "Bangalore": 171,
+      "Mumbai": 193,
+      "Delhi": 78,
+      "Coimbatore": 259
+    },
+    "vendor_id": "V002",
+    "lead_time_days": 3,
+    "carbon_kg": 0.7,
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ],
+    "image_placeholder": "https://placehold.co/600x600/e8eddf/2f4a36?text=Bamboo+Desk+Set",
+    "image_url": "/static/images/products/SKU0096.svg",
+    "green_claim": true
+  }
+]

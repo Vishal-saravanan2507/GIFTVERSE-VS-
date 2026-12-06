@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pydantic
+python-dotenv
+qrcode[pil]
+reportlab
+ortools
+alembic
+python-jose[cryptography]
+itsdangerous
+slowapi

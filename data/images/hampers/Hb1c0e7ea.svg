@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<rect width="800" height="600" rx="34" fill="#f7f3e8"/>
+<rect x="60" y="360" width="680" height="150" rx="20" fill="#b58a62" stroke="#2f4a36" stroke-width="8"/>
+<path d="M60 360 L400 220 L740 360Z" fill="#e5d2ad" stroke="#2f4a36" stroke-width="8"/>
+<rect x="370" y="220" width="60" height="290" fill="#c79a50"/>
+<rect x="60" y="360" width="680" height="150" rx="20" fill="none" stroke="#2f4a36" stroke-width="8"/>
+<rect x="75" y="260" width="58" height="110" rx="10" fill="#829579" stroke="#2f4a36" stroke-width="4"/><text x="104" y="385" text-anchor="middle" font-family="Arial" font-size="9" fill="#263229">Pearl Millet 64</text><rect x="147" y="278" width="58" height="110" rx="10" fill="#a66d4a" stroke="#2f4a36" stroke-width="4"/><text x="176" y="403" text-anchor="middle" font-family="Arial" font-size="9" fill="#263229">Gift 2</text><rect x="219" y="260" width="58" height="110" rx="10" fill="#c79a50" stroke="#2f4a36" stroke-width="4"/><text x="248" y="385" text-anchor="middle" font-family="Arial" font-size="9" fill="#263229">Gift 3</text>
+<rect x="225" y="72" width="350" height="76" rx="38" fill="#fffdf7" stroke="#d8c596" stroke-width="4"/>
+<text x="400" y="120" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#263229">Heritage Harvest</text>
+</svg>

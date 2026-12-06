@@ -1,0 +1,32 @@
+[
+  {
+    "name": "B Corp",
+    "issuer": "B Lab",
+    "valid_until": "2027-06-30",
+    "scope": "Organization"
+  },
+  {
+    "name": "FSC",
+    "issuer": "Forest Stewardship Council",
+    "valid_until": "2027-03-31",
+    "scope": "Wood & paper"
+  },
+  {
+    "name": "Fair Trade",
+    "issuer": "Fairtrade International",
+    "valid_until": "2026-12-31",
+    "scope": "Producer"
+  },
+  {
+    "name": "Organic India",
+    "issuer": "APEDA",
+    "valid_until": "2027-09-30",
+    "scope": "Organic food"
+  },
+  {
+    "name": "FSSAI",
+    "issuer": "FSSAI India",
+    "valid_until": "2028-02-28",
+    "scope": "Food safety"
+  }
+]

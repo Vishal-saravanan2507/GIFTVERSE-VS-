@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Pongal",
+    "date": "2027-01-14",
+    "region": "Chennai"
+  },
+  {
+    "name": "Holi",
+    "date": "2027-03-02",
+    "region": "All"
+  },
+  {
+    "name": "Eid",
+    "date": "2027-03-11",
+    "region": "All"
+  },
+  {
+    "name": "Onam",
+    "date": "2027-08-25",
+    "region": "South"
+  },
+  {
+    "name": "Diwali",
+    "date": "2027-10-19",
+    "region": "All"
+  },
+  {
+    "name": "Christmas",
+    "date": "2027-12-25",
+    "region": "All"
+  }
+]

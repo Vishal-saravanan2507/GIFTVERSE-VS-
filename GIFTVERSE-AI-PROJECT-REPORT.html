@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GIFTVERSE AI — Project Report</title>
+  <style>
+    :root { --forest:#2f4a36; --cream:#f7f3e8; --ink:#263229; --line:#ded8c8; --muted:#6e766d; }
+    body { margin:0; background:var(--cream); color:var(--ink); font-family:Segoe UI,Arial,sans-serif; line-height:1.65; }
+    main { max-width:980px; margin:48px auto; background:#fffdf7; border:1px solid var(--line); border-radius:24px; padding:56px; box-shadow:0 16px 50px rgba(47,74,54,.10); }
+    h1,h2,h3 { font-family:Georgia,serif; color:var(--forest); }
+    h1 { font-size:42px; margin-top:0; }
+    h2 { margin-top:42px; border-bottom:1px solid var(--line); padding-bottom:8px; }
+    table { width:100%; border-collapse:collapse; } th,td { border:1px solid var(--line); padding:10px; text-align:left; } th { background:#edf1e7; }
+    code,pre { background:#edf1e7; border-radius:6px; } code { padding:2px 5px; } pre { padding:16px; overflow:auto; }
+    a { color:var(--forest); }
+    @media(max-width:700px) { main { margin:0; border-radius:0; padding:24px 18px; } h1 { font-size:34px; } }
+  </style>
+</head>
+<body>
+<main>
+<h1>GIFTVERSE AI — Project Report</h1>
+
+<h2>1. Project Overview</h2>
+<p>GIFTVERSE AI is a full-stack sustainable corporate gifting platform covering campaign brief parsing, anonymized personalization, ESG verification, hamper optimization, procurement, stockout resilience, predictive gifting, recipient confirmation, circular recycling and impact reporting.</p>
+
+<h2>2. Technology Stack</h2>
+<ul>
+  <li>React, TypeScript and Vite</li>
+  <li>React Router and Recharts</li>
+  <li>Tailwind CSS integration</li>
+  <li>FastAPI and Pydantic</li>
+  <li>SQLModel and SQLite-ready architecture</li>
+  <li>Python QR and PDF libraries</li>
+  <li>Mock JSON seed data</li>
+  <li>Single-command run script</li>
+</ul>
+
+<h2>3. Repository Layout</h2>
+<pre>GIFTVERSE VS/
+├── frontend/
+├── backend/
+├── data/
+├── .env.example
+├── package.json
+├── run.js
+└── README.md</pre>
+
+<h2>4. Frontend Pages</h2>
+<table>
+  <tr><th>Route</th><th>Functionality</th></tr>
+  <tr><td>/</td><td>Landing page, eight-step journey and impact counters</td></tr>
+  <tr><td>/brief</td><td>Natural-language brief, editable constraints and confidence</td></tr>
+  <tr><td>/hampers</td><td>Three ranked hampers with price, weight, carbon and ESG</td></tr>
+  <tr><td>/esg</td><td>Product register, greenwashing checks and CSV/PDF reports</td></tr>
+  <tr><td>/procurement</td><td>RFQs, vendor comparison, sliders and regional split</td></tr>
+  <tr><td>/resilience</td><td>Stockout simulation and substitution approval</td></tr>
+  <tr><td>/calendar</td><td>Twelve-month festival and HRIS predictive calendar</td></tr>
+  <tr><td>/portal/:token</td><td>Recipient confirm, swap or decline portal</td></tr>
+  <tr><td>/circular</td><td>QR, recycling partners and waste-avoidance metrics</td></tr>
+  <tr><td>/dashboard</td><td>Campaign KPIs and Recharts visualizations</td></tr>
+  <tr><td>/admin</td><td>Seed reset, catalog and vendor management entry points</td></tr>
+</table>
+
+<h2>5. Design System</h2>
+<p>Earthy green, cream, sand, clay and gold palette; Georgia serif headings; Segoe UI or Inter interface typography; rounded cards; generous whitespace; pill CTAs; natural organic imagery placeholders.</p>
+
+<h2>6. Seed Data</h2>
+<ul>
+  <li>96 realistic product SKUs across nine gifting categories</li>
+  <li>12 vendors across Chennai, Bangalore, Mumbai, Delhi and Coimbatore</li>
+  <li>B Corp, FSC, Fair Trade, Organic India and FSSAI certificates</li>
+  <li>1,000 anonymized recipient cohort records</li>
+  <li>Indian festival calendar</li>
+  <li>Onboarding, anniversary and renewal HRIS events</li>
+</ul>
+
+<h2>7. Backend APIs</h2>
+<table>
+  <tr><th>Endpoint</th><th>Purpose</th></tr>
+  <tr><td>POST /api/brief/parse</td><td>Parse campaign constraints</td></tr>
+  <tr><td>POST /api/personalize</td><td>Create cohorts and recipient tokens</td></tr>
+  <tr><td>GET /api/esg</td><td>Return ESG register and Scope 3 estimate</td></tr>
+  <tr><td>GET /api/esg/report</td><td>Download CSV report</td></tr>
+  <tr><td>GET /api/esg/report/pdf</td><td>Download PDF report</td></tr>
+  <tr><td>POST /api/optimize</td><td>Generate three hamper options</td></tr>
+  <tr><td>GET /api/rfq</td><td>Display vendor quotes and regional split</td></tr>
+  <tr><td>POST /api/vendor/stockout</td><td>Simulate disruption and substitutes</td></tr>
+  <tr><td>GET /api/predictive</td><td>Generate draft predictive campaigns</td></tr>
+  <tr><td>POST /api/circular/qr</td><td>Generate package QR</td></tr>
+  <tr><td>POST /api/circular/opt-in</td><td>Record circular opt-in</td></tr>
+  <tr><td>POST /api/portal/response</td><td>Store recipient confirm/swap/decline</td></tr>
+  <tr><td>POST /api/admin/reset</td><td>Regenerate seed data</td></tr>
+</table>
+
+<h2>8. End-to-End Demo</h2>
+<ol>
+  <li>Open /brief and enter the Diwali campaign brief.</li>
+  <li>Review parsed constraints and generate hampers.</li>
+  <li>Approve an option.</li>
+  <li>Review ESG scores and export a report.</li>
+  <li>Compare vendor RFQs and regional freight.</li>
+  <li>Simulate a stockout and approve a substitute.</li>
+  <li>Open the recipient micro-portal.</li>
+  <li>Confirm, swap or decline.</li>
+  <li>Generate a circular QR and view impact metrics.</li>
+  <li>Review the final dashboard.</li>
+</ol>
+
+<h2>9. Testing</h2>
+<p>Backend tests cover ESG score boundaries, hamper budget constraints, hamper weight constraints and substitute availability.</p>
+<pre>3 passed</pre>
+<p>The frontend production build passes successfully.</p>
+
+<h2>10. Strengths</h2>
+<ul>
+  <li>Complete navigable gifting journey</li>
+  <li>Realistic 96-SKU and 1,000-recipient datasets</li>
+  <li>Responsive earthy Kotravai-inspired interface</li>
+  <li>CSV, PDF and QR outputs</li>
+  <li>Clear REST API structure</li>
+  <li>Anonymized recipient model</li>
+  <li>Reusable components and campaign stepper</li>
+  <li>Setup and demo documentation</li>
+</ul>
+
+<h2>11. Prototype Limitations</h2>
+<h3>Database</h3>
+<p>JSON files provide seed data, but campaigns and responses are not yet persistent. Add SQLModel tables, migrations and relational indexes.</p>
+
+<h3>LLM Parsing</h3>
+<p>Brief parsing uses regex and keyword fallback. Add live LLM integration, Pydantic validation, retries and confidence calibration.</p>
+
+<h3>Optimizer</h3>
+<p>The prototype uses greedy selection. Replace with OR-Tools or a mixed-integer knapsack for exact, regional and multi-cohort optimization.</p>
+
+<h3>Personalization</h3>
+<p>Add signed expiring tokens, persisted recipient responses, swap workflows and database-backed cohort privacy controls.</p>
+
+<h3>ESG</h3>
+<p>Add real certificate evidence, expiry tracking, supply-chain emission factors, Scope 3 categories, audit history and external verification.</p>
+
+<h3>Procurement</h3>
+<p>Add real RFQs, quote expiry, server-side ranking, freight-distance calculations, partial orders and ERP or vendor integration.</p>
+
+<h3>Resilience</h3>
+<p>Add diet, allergen, region, lead-time and ESG-aware matching, automatic replanning and substitution audit history.</p>
+
+<h3>Circular Gifting</h3>
+<p>Add package identity, batch tracking, real recycling destinations, QR scan events, return verification and buy-back redemption.</p>
+
+<h3>Security</h3>
+<p>The prototype has no authentication. Add SSO or OAuth, JWT or sessions, RBAC, signed recipient URLs, rate limits, audit logs and isolated campaign permissions.</p>
+
+<h2>12. Recommended Development Phases</h2>
+<ol>
+  <li>Persistence and migrations</li>
+  <li>Live LLM brief parsing</li>
+  <li>OR-Tools exact optimization</li>
+  <li>Authentication and authorization</li>
+  <li>HRIS, ERP, logistics and vendor integrations</li>
+  <li>Certificate and carbon evidence systems</li>
+  <li>Tracking, observability and alerting</li>
+  <li>Automated frontend and API test suites</li>
+</ol>
+
+<h2>13. Recommended Test Coverage</h2>
+<h3>Frontend</h3>
+<p>Route navigation, brief editing, hamper rendering, export links, RFQ sliders, stockout flow, recipient actions, QR rendering, charts, mobile layouts, loading states and API failures.</p>
+
+<h3>Backend</h3>
+<p>Brief parsing, invalid requests, budget, weight, diet, regional stock, expired certificates, greenwashing flags, substitutions, vendor ranking, exports, QR generation and recipient validation.</p>
+
+<h2>14. Deployment Recommendations</h2>
+<ul>
+  <li>Frontend: Azure Static Web Apps or App Service</li>
+  <li>Backend: Azure Container Apps or App Service</li>
+  <li>Database: Azure PostgreSQL or Azure SQL</li>
+  <li>Secrets: Azure Key Vault</li>
+  <li>Images and files: Azure Blob Storage</li>
+  <li>Logs: Azure Application Insights</li>
+  <li>CDN: Azure Front Door</li>
+  <li>CI/CD: GitHub Actions</li>
+  <li>Background jobs: Azure Functions or Container Apps Jobs</li>
+</ul>
+
+<h2>15. Final Assessment</h2>
+<p>GIFTVERSE AI is a complete interactive prototype with a strong visual identity and end-to-end demo. The major production priorities are persistent storage, live AI parsing, exact optimization, verified ESG evidence, authentication, real vendor workflows, signed QR codes and comprehensive observability.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "V001",
+    "name": "Palmyra Pantry",
+    "city": "Chennai",
+    "price_index": 0.96,
+    "lead_time_days": 4,
+    "esg_rating": 92,
+    "stock_levels": {
+      "organic": 88,
+      "millets": 76,
+      "snacks": 95
+    },
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ]
+  },
+  {
+    "id": "V002",
+    "name": "Nilgiri Naturals",
+    "city": "Bangalore",
+    "price_index": 1.02,
+    "lead_time_days": 3,
+    "esg_rating": 88,
+    "stock_levels": {
+      "coffee": 82,
+      "tea": 91,
+      "bamboo": 74
+    },
+    "certifications": [
+      "B Corp",
+      "FSSAI"
+    ]
+  },
+  {
+    "id": "V003",
+    "name": "Konkan Craft Collective",
+    "city": "Mumbai",
+    "price_index": 1.05,
+    "lead_time_days": 5,
+    "esg_rating": 90,
+    "stock_levels": {
+      "spices": 84,
+      "handloom": 68,
+      "plants": 79
+    },
+    "certifications": [
+      "Fair Trade",
+      "FSC"
+    ]
+  },
+  {
+    "id": "V004",
+    "name": "Punjab Earth Foods",
+    "city": "Delhi",
+    "price_index": 0.98,
+    "lead_time_days": 6,
+    "esg_rating": 82,
+    "stock_levels": {
+      "organic": 91,
+      "spices": 86
+    },
+    "certifications": [
+      "FSSAI",
+      "Organic India"
+    ]
+  },
+  {
+    "id": "V005",
+    "name": "Cauvery Circular Works",
+    "city": "Coimbatore",
+    "price_index": 0.93,
+    "lead_time_days": 4,
+    "esg_rating": 95,
+    "stock_levels": {
+      "bamboo": 96,
+      "steel": 88,
+      "stationery": 82
+    },
+    "certifications": [
+      "FSC",
+      "B Corp"
+    ]
+  },
+  {
+    "id": "V006",
+    "name": "Artisan Source 6",
+    "city": "Chennai",
+    "price_index": 1.03,
+    "lead_time_days": 3,
+    "esg_rating": 84,
+    "stock_levels": {
+      "all": 80
+    },
+    "certifications": [
+      "Organic India",
+      "B Corp"
+    ]
+  },
+  {
+    "id": "V007",
+    "name": "Artisan Source 7",
+    "city": "Bangalore",
+    "price_index": 1.04,
+    "lead_time_days": 7,
+    "esg_rating": 78,
+    "stock_levels": {
+      "all": 92
+    },
+    "certifications": [
+      "FSSAI",
+      "B Corp"
+    ]
+  },
+  {
+    "id": "V008",
+    "name": "Artisan Source 8",
+    "city": "Mumbai",
+    "price_index": 0.93,
+    "lead_time_days": 4,
+    "esg_rating": 92,
+    "stock_levels": {
+      "all": 66
+    },
+    "certifications": [
+      "B Corp",
+      "Organic India"
+    ]
+  },
+  {
+    "id": "V009",
+    "name": "Artisan Source 9",
+    "city": "Delhi",
+    "price_index": 1.04,
+    "lead_time_days": 7,
+    "esg_rating": 89,
+    "stock_levels": {
+      "all": 79
+    },
+    "certifications": [
+      "FSC",
+      "Fair Trade"
+    ]
+  },
+  {
+    "id": "V010",
+    "name": "Artisan Source 10",
+    "city": "Coimbatore",
+    "price_index": 1.06,
+    "lead_time_days": 3,
+    "esg_rating": 81,
+    "stock_levels": {
+      "all": 92
+    },
+    "certifications": [
+      "Fair Trade",
+      "B Corp"
+    ]
+  },
+  {
+    "id": "V011",
+    "name": "Artisan Source 11",
+    "city": "Chennai",
+    "price_index": 0.94,
+    "lead_time_days": 5,
+    "esg_rating": 79,
+    "stock_levels": {
+      "all": 70
+    },
+    "certifications": [
+      "FSC",
+      "FSSAI"
+    ]
+  },
+  {
+    "id": "V012",
+    "name": "Artisan Source 12",
+    "city": "Bangalore",
+    "price_index": 0.97,
+    "lead_time_days": 5,
+    "esg_rating": 84,
+    "stock_levels": {
+      "all": 67
+    },
+    "certifications": [
+      "FSC",
+      "FSSAI"
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "type": "client renewal",
+    "month": 2,
+    "quantity": 447,
+    "budget": 1322
+  },
+  {
+    "type": "onboarding",
+    "month": 4,
+    "quantity": 285,
+    "budget": 898
+  },
+  {
+    "type": "onboarding",
+    "month": 12,
+    "quantity": 138,
+    "budget": 1788
+  },
+  {
+    "type": "anniversary",
+    "month": 4,
+    "quantity": 118,
+    "budget": 1777
+  },
+  {
+    "type": "client renewal",
+    "month": 4,
+    "quantity": 311,
+    "budget": 1066
+  },
+  {
+    "type": "client renewal",
+    "month": 12,
+    "quantity": 305,
+    "budget": 1550
+  },
+  {
+    "type": "client renewal",
+    "month": 2,
+    "quantity": 412,
+    "budget": 1433
+  },
+  {
+    "type": "client renewal",
+    "month": 8,
+    "quantity": 379,
+    "budget": 1574
+  },
+  {
+    "type": "onboarding",
+    "month": 3,
+    "quantity": 425,
+    "budget": 1069
+  },
+  {
+    "type": "client renewal",
+    "month": 7,
+    "quantity": 278,
+    "budget": 1391
+  },
+  {
+    "type": "client renewal",
+    "month": 3,
+    "quantity": 293,
+    "budget": 1607
+  },
+  {
+    "type": "anniversary",
+    "month": 6,
+    "quantity": 301,
+    "budget": 1364
+  },
+  {
+    "type": "anniversary",
+    "month": 7,
+    "quantity": 411,
+    "budget": 1581
+  },
+  {
+    "type": "client renewal",
+    "month": 6,
+    "quantity": 331,
+    "budget": 1192
+  },
+  {
+    "type": "client renewal",
+    "month": 9,
+    "quantity": 129,
+    "budget": 1468
+  },
+  {
+    "type": "client renewal",
+    "month": 12,
+    "quantity": 150,
+    "budget": 1437
+  },
+  {
+    "type": "anniversary",
+    "month": 8,
+    "quantity": 223,
+    "budget": 700
+  },
+  {
+    "type": "client renewal",
+    "month": 1,
+    "quantity": 165,
+    "budget": 733
+  },
+  {
+    "type": "client renewal",
+    "month": 3,
+    "quantity": 475,
+    "budget": 1318
+  },
+  {
+    "type": "onboarding",
+    "month": 5,
+    "quantity": 133,
+    "budget": 1139
+  },
+  {
+    "type": "anniversary",
+    "month": 1,
+    "quantity": 415,
+    "budget": 1265
+  },
+  {
+    "type": "client renewal",
+    "month": 9,
+    "quantity": 304,
+    "budget": 1016
+  },
+  {
+    "type": "onboarding",
+    "month": 1,
+    "quantity": 255,
+    "budget": 1428
+  },
+  {
+    "type": "onboarding",
+    "month": 3,
+    "quantity": 155,
+    "budget": 1451
+  },
+  {
+    "type": "client renewal",
+    "month": 4,
+    "quantity": 139,
+    "budget": 1224
+  },
+  {
+    "type": "anniversary",
+    "month": 2,
+    "quantity": 312,
+    "budget": 1518
+  },
+  {
+    "type": "client renewal",
+    "month": 4,
+    "quantity": 395,
+    "budget": 858
+  },
+  {
+    "type": "client renewal",
+    "month": 6,
+    "quantity": 425,
+    "budget": 1688
+  },
+  {
+    "type": "onboarding",
+    "month": 8,
+    "quantity": 442,
+    "budget": 895
+  },
+  {
+    "type": "client renewal",
+    "month": 11,
+    "quantity": 173,
+    "budget": 776
+  },
+  {
+    "type": "client renewal",
+    "month": 10,
+    "quantity": 215,
+    "budget": 860
+  },
+  {
+    "type": "onboarding",
+    "month": 6,
+    "quantity": 198,
+    "budget": 1589
+  },
+  {
+    "type": "anniversary",
+    "month": 2,
+    "quantity": 465,
+    "budget": 1164
+  },
+  {
+    "type": "client renewal",
+    "month": 11,
+    "quantity": 454,
+    "budget": 723
+  },
+  {
+    "type": "client renewal",
+    "month": 11,
+    "quantity": 215,
+    "budget": 810
+  },
+  {
+    "type": "anniversary",
+    "month": 9,
+    "quantity": 41,
+    "budget": 1353
+  },
+  {
+    "type": "client renewal",
+    "month": 10,
+    "quantity": 96,
+    "budget": 1369
+  },
+  {
+    "type": "client renewal",
+    "month": 12,
+    "quantity": 133,
+    "budget": 1013
+  },
+  {
+    "type": "onboarding",
+    "month": 11,
+    "quantity": 394,
+    "budget": 1504
+  },
+  {
+    "type": "anniversary",
+    "month": 10,
+    "quantity": 314,
+    "budget": 1733
+  },
+  {
+    "type": "onboarding",
+    "month": 4,
+    "quantity": 241,
+    "budget": 1293
+  },
+  {
+    "type": "anniversary",
+    "month": 3,
+    "quantity": 87,
+    "budget": 1388
+  },
+  {
+    "type": "onboarding",
+    "month": 8,
+    "quantity": 312,
+    "budget": 800
+  },
+  {
+    "type": "client renewal",
+    "month": 7,
+    "quantity": 154,
+    "budget": 874
+  },
+  {
+    "type": "anniversary",
+    "month": 9,
+    "quantity": 242,
+    "budget": 967
+  },
+  {
+    "type": "onboarding",
+    "month": 8,
+    "quantity": 306,
+    "budget": 1105
+  },
+  {
+    "type": "anniversary",
+    "month": 7,
+    "quantity": 353,
+    "budget": 1101
+  },
+  {
+    "type": "client renewal",
+    "month": 10,
+    "quantity": 396,
+    "budget": 1773
+  },
+  {
+    "type": "onboarding",
+    "month": 4,
+    "quantity": 56,
+    "budget": 1245
+  },
+  {
+    "type": "anniversary",
+    "month": 6,
+    "quantity": 370,
+    "budget": 883
+  },
+  {
+    "type": "onboarding",
+    "month": 11,
+    "quantity": 231,
+    "budget": 1567
+  },
+  {
+    "type": "anniversary",
+    "month": 6,
+    "quantity": 117,
+    "budget": 1356
+  },
+  {
+    "type": "anniversary",
+    "month": 10,
+    "quantity": 355,
+    "budget": 749
+  },
+  {
+    "type": "anniversary",
+    "month": 3,
+    "quantity": 199,
+    "budget": 1605
+  },
+  {
+    "type": "client renewal",
+    "month": 3,
+    "quantity": 245,
+    "budget": 791
+  },
+  {
+    "type": "onboarding",
+    "month": 4,
+    "quantity": 370,
+    "budget": 1465
+  },
+  {
+    "type": "onboarding",
+    "month": 12,
+    "quantity": 456,
+    "budget": 875
+  },
+  {
+    "type": "onboarding",
+    "month": 12,
+    "quantity": 47,
+    "budget": 1197
+  },
+  {
+    "type": "client renewal",
+    "month": 3,
+    "quantity": 464,
+    "budget": 1289
+  },
+  {
+    "type": "onboarding",
+    "month": 6,
+    "quantity": 375,
+    "budget": 927
+  },
+  {
+    "type": "anniversary",
+    "month": 8,
+    "quantity": 261,
+    "budget": 746
+  },
+  {
+    "type": "anniversary",
+    "month": 4,
+    "quantity": 398,
+    "budget": 1133
+  },
+  {
+    "type": "onboarding",
+    "month": 9,
+    "quantity": 287,
+    "budget": 1229
+  },
+  {
+    "type": "client renewal",
+    "month": 8,
+    "quantity": 338,
+    "budget": 989
+  },
+  {
+    "type": "client renewal",
+    "month": 12,
+    "quantity": 362,
+    "budget": 737
+  },
+  {
+    "type": "anniversary",
+    "month": 10,
+    "quantity": 483,
+    "budget": 1778
+  },
+  {
+    "type": "onboarding",
+    "month": 5,
+    "quantity": 107,
+    "budget": 823
+  },
+  {
+    "type": "anniversary",
+    "month": 4,
+    "quantity": 424,
+    "budget": 1255
+  },
+  {
+    "type": "onboarding",
+    "month": 8,
+    "quantity": 355,
+    "budget": 717
+  },
+  {
+    "type": "onboarding",
+    "month": 7,
+    "quantity": 358,
+    "budget": 1255
+  },
+  {
+    "type": "client renewal",
+    "month": 11,
+    "quantity": 204,
+    "budget": 920
+  },
+  {
+    "type": "onboarding",
+    "month": 5,
+    "quantity": 464,
+    "budget": 1491
+  },
+  {
+    "type": "onboarding",
+    "month": 7,
+    "quantity": 280,
+    "budget": 903
+  },
+  {
+    "type": "anniversary",
+    "month": 8,
+    "quantity": 463,
+    "budget": 1788
+  },
+  {
+    "type": "onboarding",
+    "month": 3,
+    "quantity": 121,
+    "budget": 1725
+  },
+  {
+    "type": "anniversary",
+    "month": 9,
+    "quantity": 494,
+    "budget": 744
+  },
+  {
+    "type": "onboarding",
+    "month": 4,
+    "quantity": 492,
+    "budget": 1784
+  },
+  {
+    "type": "anniversary",
+    "month": 6,
+    "quantity": 270,
+    "budget": 1505
+  },
+  {
+    "type": "client renewal",
+    "month": 3,
+    "quantity": 29,
+    "budget": 1410
+  },
+  {
+    "type": "client renewal",
+    "month": 6,
+    "quantity": 201,
+    "budget": 1319
+  }
+]
