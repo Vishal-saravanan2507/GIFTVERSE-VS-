@@ -1,0 +1,19 @@
+# The deployable site is the Vite + React app in frontend/.
+# The FastAPI backend in backend/ is not part of the Netlify build.
+[build]
+  base = "frontend"
+  # Install the frontend's locked dependencies explicitly so tsc/vite are
+  # always present, even when the deploy doesn't run its own install step.
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 and @vitejs/plugin-react 6 require Node ^20.19 || >=22.12
+  NODE_VERSION = "22"
+
+# The app uses client-side routing (BrowserRouter), so deep links such as
+# /brief or /portal/gv-demo must fall back to index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
